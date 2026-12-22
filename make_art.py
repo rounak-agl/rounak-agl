@@ -193,7 +193,7 @@ def footer():
         for _ in range(34)
     )
     o = f'stroke="{INK}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"'
-    cat = f"""<g class="walk"><g transform="translate(0 104)"><g class="hop">
+    cat = f"""<g class="walk"><g transform="translate(0 109) scale(.58)"><g class="hop">
 <path class="tail" d="M-30 -4Q-54 -10 -48 -36" fill="none" stroke="{INK}" stroke-width="13" stroke-linecap="round"/><path class="tail" d="M-30 -4Q-54 -10 -48 -36" fill="none" stroke="#ff9a3d" stroke-width="6" stroke-linecap="round"/>
 <g fill="#ff9a3d" {o}><rect class="a" x="-26" y="4" width="10" height="19" rx="5"/><rect class="a b" x="-12" y="4" width="10" height="19" rx="5"/><rect class="a b" x="8" y="4" width="10" height="19" rx="5"/><rect class="a" x="20" y="4" width="10" height="19" rx="5"/>
 <rect x="-34" y="-20" width="66" height="32" rx="15"/><path d="M12 -34L16 -56L30 -44H44L58 -56L62 -34Q64 -8 37 -8Q10 -8 12 -34Z"/></g>
